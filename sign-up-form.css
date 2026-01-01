@@ -1,6 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 * {
 	margin: 0;
 	padding: 0;
+	font-family: "Roboto", Arial, Helvetica, sans-serif;
 }
 
 main {
@@ -9,8 +11,17 @@ main {
 	display: flex;
 }
 
-h3 {
-	font-family: Arial, Helvetica, sans-serif;
+a {
+	text-decoration: none;
+	color: rgb(61, 99, 22);
+}
+
+a:active {
+	color: maroon;
+}
+
+a:visited {
+	color: purple;
 }
 
 #left-section {
@@ -23,6 +34,19 @@ h3 {
 	height: 100vh;
 	width: 60vw;
 	background-color: rgb(250, 248, 248);
+	display: flex;
+	align-items: center;
+}
+
+#right-section > div {
+	height: 60vh;
+}
+
+#right-section > div > h3 {
+	margin-left: 40px;
+	width: 72%;
+	font-size: 1.5rem;
+	font-weight: 550;
 }
 
 #form-section {
@@ -30,5 +54,30 @@ h3 {
 	width: 100%;
 	background-color: white;
 	box-shadow: 0px 3px 3px rgb(129, 129, 129);
+	margin: 40px 0px 20px 0px;
 	/* box-shadow: 0px 1px 0px black;  */
+}
+
+#login-btn-link-sec {
+	margin-left: 40px;
+}
+
+#login-btn-link-sec > button{
+	background-color: rgb(61, 99, 22);
+	border: none;
+	font-weight: bold;
+	font-size: 1rem;
+	border-radius: 8px;
+	padding: 14px 60px 14px 60px;
+	color: white;
+	cursor: pointer;
+	box-shadow: 0px 2px 6px rgb(133, 132, 132);
+}
+
+#login-btn-link-sec > button:hover {
+	opacity: 80%;
+}
+
+#login-btn-link-sec > button:active {
+	opacity: 90%;
 }
