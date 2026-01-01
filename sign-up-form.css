@@ -16,12 +16,16 @@ a {
 	color: rgb(61, 99, 22);
 }
 
-a:active {
-	color: maroon;
+label {
+	display: block;
 }
 
-a:visited {
-	color: purple;
+form > div > p {
+	display: inline-block;
+}
+
+a:active {
+	color: maroon;
 }
 
 #left-section {
