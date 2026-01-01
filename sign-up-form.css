@@ -20,8 +20,20 @@ label {
 	display: block;
 }
 
-form > div > p {
+form > div > div > p {
 	display: inline-block;
+}
+
+form > div {
+	display: grid;
+	grid-template-rows: repeat(2, 1fr);
+	grid-template-columns: repeat(1, 1fr);
+	row-gap: 30px;
+}
+
+form > div > div {
+	display: flex;
+	gap: 100px
 }
 
 a:active {
@@ -39,11 +51,11 @@ a:active {
 	width: 60vw;
 	background-color: rgb(250, 248, 248);
 	display: flex;
-	align-items: center;
 }
 
 #right-section > div {
-	height: 60vh;
+	margin-top: 60px;
+	/* height: 60vh; */
 }
 
 #right-section > div > h3 {
@@ -53,13 +65,33 @@ a:active {
 	font-weight: 550;
 }
 
+form {
+	display: flex;
+	flex-direction: column;
+	margin-left: 40px;
+	gap: 20px;
+	padding-bottom: 30px;
+}
+
+form > div {
+	color: rgb(94, 93, 93);
+	font-size: 13px;
+}
+
+input {
+	border-radius: 4px;
+	border: 1px solid lightgray;
+	padding: 8px 80px;
+}
+
 #form-section {
-	height: 200px;
+	height: auto;
 	width: 100%;
 	background-color: white;
 	box-shadow: 0px 3px 3px rgb(129, 129, 129);
+	padding: 30px 0px 30px 0px;
 	margin: 40px 0px 20px 0px;
-	/* box-shadow: 0px 1px 0px black;  */
+	
 }
 
 #login-btn-link-sec {
