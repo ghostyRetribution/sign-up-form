@@ -129,3 +129,28 @@ img {
 	color: blueviolet;
 	text-decoration: underline;
 }
+
+#odin-div {
+	background-color: rgba(0, 0, 0, 0.5);
+	height: 30vh;
+	width: 40vw;
+	top: 10%;
+	left: 0;
+	position: absolute;
+}
+
+#odin-div > h1 {
+	color: white;
+	position: absolute;
+	left: 52%;
+	top: 47%;
+	font-size: 3rem;
+}
+
+#odin {
+	top: 20%;
+	left: 32%;
+	position: absolute;
+	height: 20vh;
+	width: auto;
+}
