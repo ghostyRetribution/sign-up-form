@@ -57,6 +57,10 @@ input {
 	padding: 8px 80px;
 }
 
+input:invalid {
+	border: 1px solid red;
+}
+
 img {
 	height: 100%;
 	width: 40vw;

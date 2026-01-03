@@ -5,6 +5,7 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<title>Sign Up Form</title>
 		<link rel="stylesheet" href="sign-up-form.css">
+		<script defer src="sign-up-form.js"></script>
 	</head>
 	<body>
 		<main>
@@ -32,37 +33,37 @@
 					</h3>
 
 					<div id="form-section">
-						<form action="#" method="GET">
+						<form action="#" method="GET" id="form">
 							<h2>Let's do this!</h2>
 							<div>
 								<div>
 									<p>
-										<label>FIRST NAME</label>
-										<input type="text" required>
+										<label for="fname">FIRST NAME</label>
+										<input id="fname" type="text" name="fname" required>
 									</p>
 									<p>
-										<label>LAST NAME</label>
-										<input type="text" required>
-									</p>
-								</div>
-								<div>
-									<p>
-										<label>EMAIL</label>
-										<input type="email" required>
-									</p>
-									<p>
-										<label>PHONE NUMBER</label>
-										<input type="number" required>
+										<label for="lname">LAST NAME</label>
+										<input id="lname" type="text" name="lname" required>
 									</p>
 								</div>
 								<div>
 									<p>
-										<label>PASSWORD</label>
-										<input type="password" required>
+										<label for="email">EMAIL</label>
+										<input id="email" type="email" name="email" required>
 									</p>
 									<p>
-										<label>CONFIRM PASSWORD</label>
-										<input type="password" required>
+										<label for="pnumber">PHONE NUMBER</label>
+										<input id="pnumber" type="number" name="pnumber" required>
+									</p>
+								</div>
+								<div>
+									<p>
+										<label for="pass">PASSWORD</label>
+										<input id="pass" type="password" name="pass" required>
+									</p>
+									<p>
+										<label for="pass">CONFIRM PASSWORD</label>
+										<input id="pass" type="password" name="pass" required>
 									</p>
 								</div>
 							</div>
@@ -71,7 +72,7 @@
 					<div id="login-btn-link-sec">
 						<br>
 						<br>
-						<button>Create Account</button>
+						<button form="form">Create Account</button>
 						<br>
 						<br>
 						<p>Already have an account? <a href="#">Log in</a></p>
@@ -79,7 +80,6 @@
 				</div>
 			</div>
 		</main>
-		<script src="sign-up-form.js"></script>
 	</body>
 </html>
 
